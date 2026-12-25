@@ -1,8 +1,9 @@
 from dataclasses import FrozenInstanceError
+
 import pytest
+
 from valerius.pieces.piece import Piece
 from valerius.pieces.types import Color, PieceType
-
 
 
 def test_create_piece():

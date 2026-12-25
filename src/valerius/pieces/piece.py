@@ -1,4 +1,5 @@
 from dataclasses import dataclass
+
 from valerius.pieces.types import Color, PieceType
 
 
