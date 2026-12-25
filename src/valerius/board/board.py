@@ -5,6 +5,7 @@ from valerius.pieces.types import Color, PieceType
 class Board:
     def __init__(self) -> None:
         self.squares: list[list[Piece | None]] = self._create_empty_board()
+        self.en_passant_target: tuple[int, int] | None = None
         self._setup_initial_position()
 
     def _create_empty_board(self) -> list[list[Piece | None]]:

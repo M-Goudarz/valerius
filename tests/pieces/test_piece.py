@@ -18,4 +18,3 @@ def test_piece_is_immutable():
 
     with pytest.raises(FrozenInstanceError):
         knight.color = Color.BLACK
-                      

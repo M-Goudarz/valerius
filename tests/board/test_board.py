@@ -1,4 +1,4 @@
-﻿import pytest
+import pytest
 
 from valerius.board.board import Board
 from valerius.pieces.piece import Piece
@@ -59,7 +59,6 @@ def test_initial_piece_placement():
         assert board.squares[1][col] == Piece(PieceType.PAWN, Color.WHITE)
         assert board.squares[6][col] == Piece(PieceType.PAWN, Color.BLACK)
 
-    # Spot checks for kings and queens (a1=0,0 ... h1=0,7)
     assert board.squares[0][4] == Piece(PieceType.KING, Color.WHITE)
     assert board.squares[0][3] == Piece(PieceType.QUEEN, Color.WHITE)
     assert board.squares[7][4] == Piece(PieceType.KING, Color.BLACK)
@@ -170,7 +169,7 @@ def test_set_piece_rejects_invalid_object():
     board = Board()
 
     with pytest.raises(TypeError):
-        board.set_piece(0, 0, "not a piece")  # type: ignore[arg-type]
+        board.set_piece(0, 0, "not a piece")
 
 
 def test_set_piece_invalid_coordinates():
